@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Parth Sutar 👋
 
-<!--
-**Parths2209/Parths2209** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Kolhapur, Maharashtra. Learning, building, designing. Typo | Sign | Code.
 
-Here are some ideas to get you started:
+## About me
+- 🌱 Currently learning cloud, AI and modern developer tools
+- 🔭 Building **eExamSync** — my first project, coming to GitHub soon
+- 🎨 Into typography and sign-making; I work with SignWizard and love identifying fonts
+- 🎯 Looking for internship opportunities to learn and contribute
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+Cloud · AI · Typography · Sign-making · Design
+
+## Connect with me
+- Instagram: [@par_thh_07](https://instagram.com/par_thh_07)
