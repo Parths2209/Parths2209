@@ -4,7 +4,7 @@ Kolhapur, Maharashtra. Learning, building, designing. Typo | Sign | Code.
 
 ## About me
 - 🌱 Currently learning cloud, AI and modern developer tools
-- 🔭 Building **eExamSync** — my first project, coming to GitHub soon
+- 🔭 Built [**e-ExamSync**](https://github.com/Parths2209/eExamSync) — exam seating arrangement system (PHP, MySQL)
 - 🎨 Into typography and sign-making; I work with SignWizard and love identifying fonts
 - 🎯 Looking for internship opportunities to learn and contribute
 
